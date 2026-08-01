@@ -56,17 +56,19 @@
   }
 }
 
-html {
-  scroll-behavior: smooth;
-}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
 
-body {
-  @apply bg-ink-50 font-sans text-ink-700 antialiased;
-  text-rendering: optimizeLegibility;
-}
+  body {
+    @apply bg-ink-50 font-sans text-ink-700 antialiased;
+    text-rendering: optimizeLegibility;
+  }
 
-h1, h2, h3, h4 {
-  @apply font-display text-ink-900;
+  h1, h2, h3, h4 {
+    @apply font-display text-ink-900;
+  }
 }
 
 /* Accessible focus ring, applied globally */
